@@ -1,0 +1,624 @@
+:root {
+  --mustard: #D8A300;
+  --dark-brown: #5C4033;
+  --white: #FFFFFF;
+  --light-mustard: rgba(255, 248, 225, 0.95);
+}
+/* Default (light mode) styles */
+body {
+  background-color: #FFFFFF;  
+  color: #5C4033;        
+}
+
+/* Dark mode styles */
+body.dark-mode {
+  background-color: #2C2C2C;  
+  color: #D8A300;             
+}
+
+/* Containers (change color to dark brown and text to white in dark mode) */
+body.dark-mode .container, 
+body.dark-mode .section, 
+body.dark-mode .sidebar {
+  background-color: #5C4033;  
+  color: #FFFFFF;            
+}
+
+/* Sidebar specific background color in dark mode */
+body.dark-mode .container-fluid .sidebar .p-3.bg-light-mustard {
+  background-color: #5C4033;  
+  color: #FFFFFF;             
+}
+
+/* Sidebar links in dark mode */
+body.dark-mode .container-fluid .sidebar a {
+  color: #FFFFFF;           
+}
+
+body.dark-mode .container-fluid .sidebar a:hover {
+  color: #D8A300;        
+}
+
+/* Buttons (to match dark mode color scheme) */
+button.dark-mode {
+  background-color: #5C4033;  
+  color: #D8A300;      
+}
+
+button.light-mode {
+  background-color: #D8A300;  
+  color: #5C4033;       
+}
+
+/* Sidebar container (in both Account and Add Recipe pages) */
+body.dark-mode aside .p-3.bg-light-mustard,
+body.dark-mode .sidebar {
+  background-color: var(--dark-brown) !important;
+  color: #FFFFFF !important;
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Sidebar links in dark mode */
+body.dark-mode aside a {
+  color: #FFFFFF !important;
+}
+body.dark-mode aside a:hover {
+  color: var(--mustard) !important;
+}
+
+/* Favorite Recipes cards */
+body.dark-mode .card {
+  background-color: var(--dark-brown) !important;
+  color: #FFFFFF !important;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Inside the card (title + text) */
+body.dark-mode .card .card-title,
+body.dark-mode .card .card-text {
+  color: #FFFFFF !important;
+}
+
+/* Card body background fix */
+body.dark-mode .card-body {
+  background-color: var(--dark-brown) !important;
+  color: #FFFFFF !important;
+}
+
+/* Card buttons */
+body.dark-mode .card .btn-outline-dark-brown {
+  border-color: #FFFFFF !important;
+  color: #FFFFFF !important;
+}
+body.dark-mode .card .btn-outline-dark-brown:hover {
+  background-color: #FFFFFF !important;
+  color: var(--dark-brown) !important;
+}
+
+/* ===== FAQ Dark Mode ===== */
+body.dark-mode .faq-container.bg-light-mustard {
+  background-color: var(--dark-brown) !important;
+  color: var(--white) !important;
+  border-radius: 8px;
+}
+
+body.dark-mode .faq-item {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3) !important;
+}
+
+body.dark-mode .faq-question {
+  color: var(--mustard) !important;
+}
+
+body.dark-mode .faq-question:hover {
+  color: var(--white) !important;
+}
+
+body.dark-mode .faq-answer {
+  color: var(--white) !important;
+}
+
+/* ===== Form Dark Mode ===== */
+body.dark-mode form.bg-light-mustard {
+  background-color: var(--dark-brown) !important;
+  color: var(--white) !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+}
+
+/* Input field inside dark mode form */
+body.dark-mode form.bg-light-mustard input.form-control {
+  background-color: #3a3a3a !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.3) !important;
+}
+
+body.dark-mode form.bg-light-mustard input.form-control::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* Button inside the form */
+body.dark-mode form.bg-light-mustard .btn.btn-mustard {
+  background-color: var(--mustard) !important;
+  color: var(--dark-brown) !important;
+  border: none;
+}
+
+body.dark-mode form.bg-light-mustard .btn.btn-mustard:hover {
+  background-color: var(--white) !important;
+  color: var(--dark-brown) !important;
+}
+
+/* Логотип */
+.logo {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Цвета Bootstrap */
+.bg-dark-brown { background-color: var(--dark-brown) !important; }
+.text-dark-brown { color: var(--dark-brown) !important; }
+.bg-light-mustard { background-color: var(--light-mustard) !important; }
+.text-mustard { color: var(--mustard) !important; }
+
+/* ===== Кнопки ===== */
+.btn-mustard {
+  background-color: var(--mustard);
+  color: var(--dark-brown);
+  border: none;
+  transition: 0.3s;
+}
+.btn-mustard:hover {
+  background-color: var(--dark-brown);
+  color: var(--mustard);
+}
+.btn-outline-dark-brown {
+  border: 2px solid var(--dark-brown);
+  color: var(--dark-brown);
+}
+.btn-outline-dark-brown:hover {
+  background-color: var(--dark-brown);
+  color: var(--mustard);
+}
+
+/* Reset button: white background with dark-brown text */
+button[type="reset"].btn-outline-dark-brown {
+  background-color: #FFFFFF; 
+  color: #5C4033;            
+  border: 2px solid #5C4033; 
+}
+
+/* Hover effect: dark-brown background with white text */
+button[type="reset"].btn-outline-dark-brown:hover {
+  background-color: #5C4033; 
+  color: #FFFFFF;            
+}
+
+/* Default (light mode) styles for the Read More button */
+button#readMoreBtn {
+  background-color: #D8A300; 
+  color: #5C4033;            
+  border: none;
+  padding: 8px 16px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button#readMoreBtn:hover {
+  background-color: #5C4033;  
+  color: #FFFFFF;          
+}
+
+/* Dark mode styles for the Read More button */
+body.dark-mode button#readMoreBtn {
+  background-color: #D8A300; 
+  color: #5C4033;            
+}
+
+body.dark-mode button#readMoreBtn:hover {
+  background-color: #5C4033; 
+  color: #FFFFFF;           
+}
+/* ===== Sidebar ===== */
+.sidebar {
+  background: var(--light-mustard);
+  border: 1px solid rgba(92, 64, 51, 0.5);
+  border-radius: 8px;
+}
+
+.sidebar h3 {
+  color: var(--dark-brown);
+  margin-bottom: 10px;
+}
+
+.sidebar a {
+  color: var(--dark-brown);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.sidebar a:hover {
+  color: var(--mustard);
+}
+
+/* ===== Section Styles ===== */
+.section {
+  background: var(--light-mustard);
+  border: 1px solid rgba(92, 64, 51, 0.5);
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 30px;
+}
+.section-title {
+  position: relative;
+  padding-bottom: 8px;
+  font-weight: bold;
+}
+.section-title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 50px;
+  height: 4px;
+  background: var(--mustard);
+  border-radius: 2px;
+}
+
+/* ===== Card ===== */
+.card {
+  border: 1px solid rgba(92, 64, 51, 0.3);
+  border-radius: 8px;
+  background-color: #fffbea;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+.card-img-top {
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px 8px 0 0;
+}
+.card-body {
+  background-color: var(--light-mustard);
+}
+
+/* ===== Footer ===== */
+footer {
+  font-size: 0.9rem;
+  background-color: var(--dark-brown);
+  color: var(--white);
+}
+
+/* ===== Task 2: FAQ Accordion Styles ===== */
+.faq-container {
+  margin: 0 auto;
+}
+
+.faq-item {
+  border-bottom: 1px solid rgba(92, 64, 51, 0.3);
+  padding: 15px 0;
+}
+
+.faq-question {
+  cursor: pointer;
+  position: relative;
+  font-weight: bold;
+  color: var(--dark-brown);
+  transition: color 0.3s ease;
+}
+
+.faq-question:hover {
+  color: var(--mustard);
+}
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease, opacity 0.4s ease;
+  opacity: 0;
+}
+
+.faq-answer.show {
+  max-height: 200px;
+  opacity: 1;
+  margin-top: 10px;
+}
+/* ===== Task 3: Popup Subscription Form ===== */
+.popup-overlay {
+  display: none; 
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.popup-content {
+  width: 90%;
+  max-width: 400px;
+  background: var(--light-mustard);
+  border: 2px solid var(--dark-brown);
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  position: relative;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.close-btn {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  font-size: 1.5rem;
+  color: var(--dark-brown);
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.close-btn:hover {
+  color: var(--mustard);
+}
+
+/* Animation for popup */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* Change Background Button */
+#changeBgBtn {
+  transition: background-color 0.3s, color 0.3s;
+}
+/* ===== Small Devices (≤ 767px) ===== */
+@media (max-width: 767px) {
+
+  h1, h2, h3 {
+    font-size: 1.3rem;
+  }
+
+  p, label, input, textarea, select, button {
+    font-size: 0.9rem;
+  }
+
+  .row {
+    flex-direction: column !important;
+  }
+
+  aside.col-lg-3 {
+    width: 100% !important;
+    max-width: 100%;
+    margin-bottom: 20px;
+  }
+
+  main.col-lg-9 {
+    width: 100% !important;
+    max-width: 100%;
+  }
+
+  .sidebar,
+  .p-3.bg-light-mustard.rounded {
+    padding: 15px !important;
+    text-align: center;
+  }
+
+  .sidebar h3 {
+    font-size: 1.1rem;
+  }
+
+  .section {
+    margin-top: 0;
+  }
+
+  .navbar {
+    padding: 10px 15px !important;
+  }
+
+  .logo {
+    width: 45px;
+    height: 45px;
+  }
+
+  .btn-group {
+    flex-direction: column !important;
+    gap: 10px;
+  }
+
+  .btn-group .btn {
+    width: 100%;
+  }
+}
+
+/* ===== Tablets (768px–991px) ===== */
+@media (min-width: 768px) and (max-width: 991px) {
+  aside.col-lg-3 {
+    margin-bottom: 20px;
+  }
+
+  .btn-group .btn {
+    width: 48%;
+  }
+}
+/* ===== Task 1: Search Bar Styles ===== */
+.input-group {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+  gap: 10px;
+}
+
+#searchInput {
+  border: 2px solid var(--dark-brown);
+  border-radius: 8px;
+  padding: 10px 15px;
+  font-size: 1rem;
+  color: var(--dark-brown);
+  background-color: #fffbea;
+  flex: 1;
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+#searchInput:focus {
+  outline: none;
+  border-color: var(--mustard);
+  box-shadow: 0 0 6px rgba(216, 163, 0, 0.4);
+}
+
+#searchBtn {
+  background-color: var(--mustard);
+  color: var(--dark-brown);
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+#searchBtn:hover {
+  background-color: var(--dark-brown);
+  color: var(--mustard);
+}
+
+/* Подсветка совпадений */
+.highlight {
+  background-color: rgba(255, 230, 128, 0.7);
+  border-radius: 4px;
+  padding: 2px 4px;
+}
+#scrollProgressContainer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 8px;
+  background-color: #222; 
+  z-index: 1000;
+}
+
+#scrollProgressBar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #ffcc00, #ff6f61, #f06292, #42a5f5);
+  background-size: 400% 100%;
+  border-radius: 0 4px 4px 0;
+  transition: width 0.15s ease-out;
+  animation: gradientMove 4s linear infinite;
+}
+
+/* Animated gradient effect */
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+/* ===== AI Chat Styles ===== */
+#aiChatContainer {
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-box {
+  height: 500px;
+  overflow-y: auto;
+  border: 1px solid var(--dark-brown);
+  border-radius: 6px;
+  padding: 8px;
+  background-color: #fffbea; 
+  font-size: 0.9rem;
+}
+
+.chat-box .user-msg {
+  font-weight: bold;
+  margin-bottom: 6px;
+  color: var(--dark-brown);
+}
+
+.chat-box .ai-msg {
+  margin-bottom: 6px;
+  color: var(--dark-brown);
+}
+
+body.dark-mode #aiChatContainer {
+  background-color: var(--dark-brown);
+}
+
+body.dark-mode .chat-box {
+  background-color: #3a3a3a;
+  color: #fffbea;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+body.dark-mode .chat-box .user-msg {
+  color: var(--mustard);
+}
+
+body.dark-mode .chat-box .ai-msg {
+  color: #ffffff;
+}
+
+#chatInput {
+  border-radius: 6px;
+}
+
+body.dark-mode #chatInput {
+  background-color: #5C4033;
+  color: #fffbea;
+  border: 1px solid var(--mustard);
+}
+
+#chatSend {
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+#chatSend:hover {
+  opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 767px) {
+  .chat-box {
+    height: 250px;
+  }
+  #aiChatContainer {
+    margin-top: 20px;
+  }
+}
+.name-animation-container {
+    position: fixed;
+    pointer-events: none; 
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--mustard); 
+    opacity: 0;
+    z-index: 99999;
+    transform: translate(-50%, -50%) scale(0.5); 
+    text-shadow: 0 0 5px var(--dark-brown);
+    white-space: nowrap; 
+}
+
+@keyframes showName {
+    0% {
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(0.5) translateY(0);
+    }
+    30% {
+        opacity: 1; 
+        transform: translate(-50%, -50%) scale(1.2) translateY(-10px); 
+    }
+    100% {
+        opacity: 0; 
+        transform: translate(-50%, -50%) scale(0.8) translateY(-50px); 
+    }
+}
+
+.active-name-animation {
+    animation: showName 0.7s ease-out forwards;
+}
